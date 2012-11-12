@@ -1,3 +1,1 @@
-- To scale all Zones easily, use a Zone as a parent of all other Zones, as if it was the TouchClient, and make sure its draw and touch methods are empty.
-
 - To avoid scaling a child Zone A of a parent Zone B, make it a sibling Zone instead (add it to Zone C, which is Zone B's parent Zone, instead), as long as ordering of the Zones is correct, the sibling Zone A should appear on top. Instead of this: C-B-A , do this : C-{B,A}
