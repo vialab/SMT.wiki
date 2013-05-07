@@ -1,0 +1,1 @@
+This is a guide to getting started with SMT, it covers the concepts and use of the basic operations.
