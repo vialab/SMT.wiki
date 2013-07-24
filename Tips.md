@@ -2,4 +2,4 @@
 
 - If you get java.lang.OutOfMemoryError, Increase the maximum memory in the processing Preferences, also see [Processing Troubleshooting](http://wiki.processing.org/w/Troubleshooting#Out_Of_Memory_Errors_.28java.lang.OutOfMemoryError.29)
 
-- To stop strokes from rendering on top of everything else call hint(DISABLE_OPTIMIZED_STROKE) in setup() (This will cause a large decrease in performance), or you can render at different depths
+- To get better performance at the cost of improper 2D stroke occlusion, call hint(ENALBE_OPTIMIZED_STROKE) in setup()
